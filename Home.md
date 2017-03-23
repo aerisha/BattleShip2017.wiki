@@ -1,1 +1,1 @@
-### ### ### **# Welcome to the BattleShip2017 wiki!**
+### ### **Welcome to the BattleShip2017 wiki!**
