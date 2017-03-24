@@ -11,4 +11,8 @@
 
 ## Overview of the gameplay
 
+> BattleShip is primarily a guessing game, with each player trying to figure out the location of other's warships and shoot them dwon. The original battleship game was played with paper and pencil, invented by Clifford Von Wickler before World War I. Now, this game is also played as a board game, a video game, a computer game and an online game.
+
+## Game screens and flow
+
 
