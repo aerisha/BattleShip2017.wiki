@@ -16,7 +16,7 @@
 ## Game screens and flow
 Game Screens
 
-![Game Flow](gameFlow.png)
+
 
 ### Game flow
 
