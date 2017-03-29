@@ -25,7 +25,7 @@ Game flow:
 ## User Interface
 
 ## Gameplay
-
+![](https://github.com/aerisha/BattleShip2017/blob/master/gameplay.jpg)
 
 ## Assets
 
