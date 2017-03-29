@@ -29,19 +29,19 @@ Game flow:
 ## Assets
 
 Images
-*Background Images
-*Different type of ships images
-*Canvas images
+* Background Images
+* Different type of ships images
+* Canvas images
 
 Audio
-*Starting sound
-*Background sound
-*Trigger sound 
-*Hit sound
-*Blasted / Ship destroyed sound
-*Missed hit sound 
-*End game sound
-*Game over / Lose game sound 
-*Button Clicked sound 
-*Credit display sound
+* Starting sound
+* Background sound
+* Trigger sound 
+* Hit sound
+* Blasted / Ship destroyed sound
+* Missed hit sound 
+* End game sound
+* Game over / Lose game sound 
+* Button Clicked sound 
+* Credit display sound
 
