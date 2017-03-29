@@ -32,7 +32,7 @@ Player interactions in the game rely heavily on the grids. These grids acts the 
 The image shows a paper-based version of the game. The letters and nummbers on the sides of the grids are used as coordinates for player interactions. For instance, to move to D row column 7, the input request from the player would be D7.
 
 ## Gameplay
-
+![](https://github.com/aerisha/BattleShip2017/blob/a9c577704b99ccd4c8e02a1bee53a54c702f5145/gameplay.jpg)
 
 Game Play:
 
