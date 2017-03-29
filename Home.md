@@ -27,6 +27,14 @@ Game flow:
 ## Gameplay
 ![](https://github.com/aerisha/BattleShip2017/blob/master/gameplay.jpg)
 
+Game Play:
+
+1. The basic Battleship rules and instructions for playing the game are each player place their ship in theirs battlefield once located, calls out one shot (or coordinate) each turn in attempt to hit one of their opponent’s ships. 
+2. To “hit” one of your opponent’s ships, you must call out a letter and a number of where you think one of their ships is located. 
+3. The instructions state that once a shot is called, the opponent must immediately call out “hit” or “miss.” If one of your ships gets hit, place a red peg over the hole location on your ships that was called out. If calling a shot (or trying to hit your opponent’s ships), mark a red peg (if a hit was made) or a white peg (a miss) on your target grid located on the lid or the vertical divider between you and your opponent. This will help you keep track of your hits and misses in your hunt to find their ships.
+4. Once all holes on a ship have been filled with red pegs, your ship has sunk and must be removed from the ocean. You then announce which ship has sunk. 
+5. The Battleship rules on successfully sinking a ship are as follows: Carrier – 5 hits, Battleship – 4 hits, Cruiser – 3 hits, Submarine – 3 hits, Destroyer – 2 hits. 
+
 ## Assets
 
 Images
