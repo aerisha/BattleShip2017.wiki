@@ -15,8 +15,11 @@
 
 ## Game screens and flow
 Game Screens:
+![](https://github.com/aerisha/BattleShip2017/blob/master/battleshipss1.PNG)
+Initial screen of the game
 
-
+![](https://github.com/aerisha/BattleShip2017/blob/master/battleshipss2.PNG)
+In game screen
 
 Game flow:
 
