@@ -17,7 +17,7 @@
 ### Game Screens
 
 ### Game flow
-![game flow](images/gameFlow.png)
+
 
 ## User Interface
 
