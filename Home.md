@@ -23,6 +23,13 @@ Game flow:
 ![](https://github.com/aerisha/BattleShip2017/blob/master/gameFlow.PNG)
 
 ## User Interface
+The Battleship is a grid-based game. Which means that the base interface of the game are built in grid form. The grids have dimension of 10 square grids x 10 square grids with X and Y axis labelled with letters and numbers respectively. There are 2 main grids:
+1. For player to arrange ships and record shots by their opponent.
+2. For player to record their own shots.
+Player interactions in the game rely heavily on the grids. These grids acts the same way as coordinates do in allowing players to set and move to their desired position. 
+![](https://github.com/aerisha/BattleShip2017/blob/master/Battleships_Paper_Game.png)
+
+The image shows a paper-based version of the game. The letters and nummbers on the sides of the grids are used as coordinates for player interactions. For instance, to move to D row column 7, the input request from the player would be D7.
 
 ## Gameplay
 ![](https://github.com/aerisha/BattleShip2017/blob/master/gameplay.jpg)
