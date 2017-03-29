@@ -16,10 +16,11 @@
 ## Game screens and flow
 Game Screens:
 
-![](https://github.com/aerisha/BattleShip2017/blob/master/gameFlow.PNG)
+
 
 Game flow:
 
+![](https://github.com/aerisha/BattleShip2017/blob/master/gameFlow.PNG)
 
 ## User Interface
 
