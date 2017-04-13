@@ -77,3 +77,7 @@ Bugs:
 
 
 Extension Ideas:
+
+
+
+## Syntax Errors
