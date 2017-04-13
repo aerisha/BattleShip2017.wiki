@@ -47,12 +47,12 @@ Game Play:
 
 ## Assets
 
-Images
+Images:
 * Background Images
 * Different type of ships images
 * Canvas images
 
-Audio
+Audio:
 * Starting sound
 * Background sound
 * Trigger sound 
@@ -64,3 +64,16 @@ Audio
 * Button Clicked sound 
 * Credit display sound
 
+## Functional Issues
+
+
+
+## Missing Features, Bugs or Extenxion Ideas
+
+Missing Features:
+
+
+Bugs:
+
+
+Extension Ideas:
