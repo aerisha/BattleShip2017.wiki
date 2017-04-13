@@ -65,7 +65,11 @@ Audio:
 * Credit display sound
 
 ## Functional Issues
-
+* missing action for easy opponent
+* grid's graphical coordinate are not aligned to actual mouseclick when deploying ships
+* only able to deploy ship through preset shuffle
+* winning does not show result
+* game end glitch, application freezes before going back to main menu
 
 
 ## Missing Features, Bugs or Extenxion Ideas
