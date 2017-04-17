@@ -88,3 +88,4 @@ Extension Ideas:
 
 ![](https://github.com/aerisha/BattleShip2017/blob/1675eecd00040835ea3619facd2ed44f551b1750/syntaxerror.PNG)
 
+![syntax2](https://github.com/aerisha/BattleShip2017/blob/e40aed6dd957298ac25b8c2ee15f66d9be03b38c/syntaxerror2.PNG)
