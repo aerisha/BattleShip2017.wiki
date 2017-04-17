@@ -87,3 +87,4 @@ Extension Ideas:
 ## Syntax Errors
 
 ![](https://github.com/aerisha/BattleShip2017/blob/1675eecd00040835ea3619facd2ed44f551b1750/syntaxerror.PNG)
+
