@@ -74,10 +74,10 @@ Audio:
 
 ## Missing Features, Bugs or Extenxion Ideas
 
-Missing Features:
+Missing Features: AI Medium Player preset
 
 
-Bugs:
+Bugs: Grid clicking coordinate inaccurate, unable to place ships properly, audio issue
 
 
 Extension Ideas:
