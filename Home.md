@@ -64,6 +64,16 @@ Audio:
 * Button Clicked sound 
 * Credit display sound
 
+## List All Files Description
+
+
+
+
+## List Code or Resources that not being used
+
+
+
+
 ## Functional Issues
 * missing action for easy opponent
 * grid's graphical coordinate are not aligned to actual mouseclick when deploying ships
