@@ -101,6 +101,50 @@ Audio:
 * AIHardPlayer
 > Is a type of player. AI will know the directions of the ships when it has found 2 ship tiles and will try to destroy that ship. If that ship is not destroyed it will shoot the other way. Ship still not destroyed, then the AI knows it has hit multiple ships. Then will try to destoy all around tiles that have been hit.
 
+* AIMediumPlayer
+>  The AIMediumPlayer is a type of player where it will try and destroy a ship if it has found a ship.
+
+* AIOption
+> Shows the different levels of AI.
+
+* AIPlayer
+> Is also a type of player. It can readomly deploy ships, it also has the functionality to generate coordinates and shoot at tiles.
+
+* AttackResult
+> Shows the result after a shoot has been made.
+
+* BattleShipsGame
+> Controls a big part of the game. It will add the two players to the game and make sure that both players ships are all deployed before starting the game. It also allows players to shoot and swap turns between player. It will also check if players are destroyed.
+
+* Direction
+> The direction the ship can be oriented.
+
+* ISeaGrid
+> Defines the read only interface of a Grid. This allows each player to see and attack their opponents grid  
+
+* Player
+> Player has its own _PlayerGrid, and can see an _EnemyGrid, it can also check if all ships are deployed and if all ships are detroyed. A Player can also attach.
+
+* ResultOfAttack
+> Shows the result of attacked.
+
+* SeaGrid
+> The grid upon which the ships are deployed and is viewable via the ISeaGrid interface as a read only grid. This can be used in conjuncture with the SeaGridAdapter to mask the position of the ships.
+
+* SeaGridAdapter
+> Allows for the change in a sea grid view. Whenever a ship is presented it changes the view into a sea tile instead of a ship tile.
+
+* Ship
+> Contains all the details about itself. For example the shipname, size, number of hits taken and the location. Its able to add tiles, remove, hits taken and if its deployed and destroyed. 
+
+* ShipName
+> The names of all of the ships in the game.
+
+* Tile
+> Tile knows its location on the grid, if it is a ship and if it has been shot before.
+
+* TileView
+> The values that are visable for a given tile.
 
 ## List Code or Resources that not being used
 
