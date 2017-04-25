@@ -147,9 +147,8 @@ Audio:
 > The values that are visable for a given tile.
 
 ## List Code or Resources that not being used
-
-
-
+* Siren.wav is did not being utilized. 
+In GameResources.cs contain the sound effect file `NewSound("Sink", "sink.wav");`. However there no such document in the assets/sounds folder. Same applies to GameController.cs where there is no siren.wav been apply in the program. Hence, this sound and any code identify with it must be pointless.
 
 ## Functional Issues
 * missing action for easy opponent
