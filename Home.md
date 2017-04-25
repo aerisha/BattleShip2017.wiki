@@ -65,8 +65,41 @@ Audio:
 * Credit display sound
 
 ## List All Files Description
+* DeploymentController 
+> Control the players action during the deployment phase.
 
+* DiscoveryController
+> Handle the battle phase.
 
+* EndingGameController
+> Responsible for managing the interactions at the end of the game.
+
+* GameController
+> Responsible for controlling the game, managing user input, and displaying the current phase of the game.
+
+* GameLogic
+> The Main of the program.
+
+* GameResources
+> Stores and loads all of the game media resources such as images, audio, fonts, and animations.
+
+* GameState
+> Represent the state of the Battleships game play and is used to control the actions and view that displayed to the player
+
+* HighScoreController
+> Collecting and displaying high score records.
+
+* Instructions
+> Control the instruction page.
+
+* MenuController
+> Handles the drawing and users interactions form the Menu which includes Main Menu, Game Menu, and Setting Menu
+
+* UtilityFunctions
+> Contains a number of utility methods for drawing and interaction with the mouseclick.
+
+* AIHardPlayer
+> Is a type of player. AI will know the directions of the ships when it has found 2 ship tiles and will try to destroy that ship. If that ship is not destroyed it will shoot the other way. Ship still not destroyed, then the AI knows it has hit multiple ships. Then will try to destoy all around tiles that have been hit.
 
 
 ## List Code or Resources that not being used
