@@ -173,6 +173,8 @@ In GameResources.cs contain the sound effect file `NewSound("Sink", "sink.wav");
 * Add "Quit" button at the Discovery and Deployment method 
 * Add "Mute" button
 * Add "Help" button
+* Add "Restart" button
+* Upgrade ship model into 3D model
 
 
 ## Syntax Errors
