@@ -175,6 +175,7 @@ In GameResources.cs contain the sound effect file `NewSound("Sink", "sink.wav");
 * Add "Help" button
 * Add "Restart" button
 * Upgrade ship model into 3D model
+* Enlarge the Main Menu buttons font size
 
 
 ## Syntax Errors
