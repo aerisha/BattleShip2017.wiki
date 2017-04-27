@@ -171,7 +171,7 @@ In GameResources.cs contain the sound effect file `NewSound("Sink", "sink.wav");
 **Extension Ideas:**
 * Add "Give Up" button at the Discovery and Deployment method 
 * Add "Quit" button at the Discovery and Deployment method 
-* Add "M" function to mute the background music y pressing "M" from the keyboard
+* Add "M" function to mute the background music by pressing "M" button from the keyboard
 * Add "Help" button
 * Add "Restart" button
 * Upgrade ship model into 3D model
