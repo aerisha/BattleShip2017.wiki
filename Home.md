@@ -160,14 +160,17 @@ In GameResources.cs contain the sound effect file `NewSound("Sink", "sink.wav");
 
 ## Missing Features, Bugs or Extenxion Ideas
 
-Missing Features: AI Medium Player preset
+**Missing Features:**
+* AI Medium Player preset
 
+**Bugs:** 
+* Grid clicking coordinate inaccurate
+* unable to place ships properly
+* audio issue
 
-Bugs: Grid clicking coordinate inaccurate, unable to place ships properly, audio issue
-
-
-Extension Ideas:
-
+**Extension Ideas:**
+* Add Give Up button at the Discovery and Deployment method 
+* Add Quit button at the Discovery and Deployment method 
 
 
 ## Syntax Errors
