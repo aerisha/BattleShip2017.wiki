@@ -169,8 +169,10 @@ In GameResources.cs contain the sound effect file `NewSound("Sink", "sink.wav");
 * audio issue
 
 **Extension Ideas:**
-* Add Give Up button at the Discovery and Deployment method 
-* Add Quit button at the Discovery and Deployment method 
+* Add "Give Up" button at the Discovery and Deployment method 
+* Add "Quit" button at the Discovery and Deployment method 
+* Add "Mute" button
+* Add "Help" button
 
 
 ## Syntax Errors
